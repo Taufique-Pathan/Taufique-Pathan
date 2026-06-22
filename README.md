@@ -1,5 +1,19 @@
 # 💫 About Me:
-I am Frasher<br>I am Skilled in Python<br>I am Good in AI and ML
+👋 Hi, I'm Taufique
+
+🚀 Data Analytics | Data Science | Machine Learning | AI & Generative AI Enthusiast
+
+Passionate about transforming raw data into actionable insights and building intelligent solutions that drive business impact. I specialize in leveraging data, machine learning, and AI technologies to solve complex problems and create scalable, data-driven applications.
+
+💡 What I Do
+📊 Data Analysis & Business Intelligence
+🧹 Data Cleaning, Wrangling & Feature Engineering
+📈 Statistical Analysis & Predictive Modeling
+🤖 Machine Learning & Deep Learning
+🧠 Artificial Intelligence & Generative AI Applications
+🐍 Python Development for Data Science & Automation
+📉 Data Visualization & Storytelling
+☁️ End-to-End AI/ML Solution Development
 
 
 ## 🌐 Socials:
